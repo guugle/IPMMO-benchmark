@@ -4,6 +4,18 @@
 The problem of optimizing information propagation has always been a complex optimization issue. Its difficulty stems from the diversity of problems, propagation models, and scenarios, as well as the lack of comparable standards. This paper integrates existing models and network scenarios to construct an exploratory benchmark named IPMMO.It consists of 4 typical optimization problems, named Information Maximization, Information Blocking Maximization, Propagation Maximization, and Propagation Minimization. Regular, random, scale-free,and small-world networks are introduced in the benchmark as network
 testing environments. This research promotes the standardization of optimization objectives in this field to some extent. 
 
+## Paper
+
+**IPMMO: An Exploratory Benchmark for Information Propagation Optimization** was published in the proceedings of the International Computer Science Conference (2025), pages 224–236, by Springer Nature Singapore.
+
+[Read the paper (PDF)](docs/papers/IPMMO_2025.pdf)
+
+## Citation
+
+If you use IPMMO in your research, please cite:
+
+> Gu G, Zuo W, Zhao T F, et al. IPMMO: An Exploratory Benchmark for Information Propagation Optimization[C]//International Computer Science Conference. Singapore: Springer Nature Singapore, 2025: 224-236.
+
 ## Project Structure
 ```
 IPMMO-benchmark/
@@ -11,6 +23,9 @@ IPMMO-benchmark/
 ├── requirements.txt         # Dependencies list
 ├── data/                    # Data directory
 │   └── csv/                 # Network data in CSV format
+├── docs/                    # Documentation and publications
+│   └── papers/
+│       └── IPMMO_2025.pdf   # Published IPMMO paper
 ├── src/                     # Source code directory
 │   ├── models/              # Propagation model implementations
 │   ├── nets/                # Network generation and processing tools
